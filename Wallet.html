@@ -12,14 +12,14 @@
         import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js";
         import { getFirestore, doc, setDoc, onSnapshot, getDoc } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
         const firebaseConfig = {
-          apiKey: "AIzaSyA3cqz-lbPiwnlURUAoaUhxtNrvcUUU0jI",
-          authDomain: "my-wallet-bad7f.firebaseapp.com",
-          projectId: "my-wallet-bad7f",
-          storageBucket: "my-wallet-bad7f.firebasestorage.app",
-          messagingSenderId: "547889567965",
-          appId: "1:547889567965:web:b70af167c75cad9721e334",
-          measurementId: "G-K30BVV0YQR"
-        };
+  apiKey: "AIzaSyCmYToIkNi_xEIPaMzoD3Np2PHgPSZiphk",
+  authDomain: "my-wallet-be98e.firebaseapp.com",
+  projectId: "my-wallet-be98e",
+  storageBucket: "my-wallet-be98e.firebasestorage.app",
+  messagingSenderId: "473976053952",
+  appId: "1:473976053952:web:086e5a606e5e0d67358d25",
+  measurementId: "G-DWLK09XCLW"
+};
         const app = initializeApp(firebaseConfig);
         const db = getFirestore(app);
         const DATA_DOC = doc(db, "wallet", "shared_data");
